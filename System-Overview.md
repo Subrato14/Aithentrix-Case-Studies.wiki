@@ -1,4 +1,3 @@
-# System Overview
 
 The SaaS Subscription System automates:
 - Recurring billing
