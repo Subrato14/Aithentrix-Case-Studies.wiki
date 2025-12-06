@@ -1,4 +1,3 @@
-# Architecture
 
 ## High-Level Diagram
 Frontend (Next.js) → Backend API (Node/Nest){Stripe Webhooks} → DB (PostgreSQL)
