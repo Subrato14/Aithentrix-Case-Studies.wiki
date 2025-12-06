@@ -1,5 +1,5 @@
 
-The SaaS Subscription System automates:
+## The SaaS Subscription System automates:
 - Recurring billing
 - Plan & pricing
 - Coupons & trials
@@ -9,7 +9,7 @@ The SaaS Subscription System automates:
 - Failed-payment retries
 - Webhooks for billing events
 
-Modules:
+## Modules:
 1. Authentication & RBAC
 2. Subscription Engine
 3. Billing & Invoices
