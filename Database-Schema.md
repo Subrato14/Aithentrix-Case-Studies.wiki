@@ -13,7 +13,7 @@
 - currency_rates
 - notifications
 
-Important Relations:
+## Important Relations:
 - User ↔ Subscription (1:M)
 - Subscription ↔ Invoice (1:M)
 - Plan ↔ Plan Features (1:M)
