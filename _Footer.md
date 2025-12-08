@@ -1,4 +1,3 @@
----
 
 ## 📌 About This Project
 This project is part of a multi-repository initiative showcasing full-stack architecture, engineering standards, and production-ready development patterns across various domains (SaaS, Real Estate, E-commerce, Healthcare, LMS).  
@@ -7,7 +6,7 @@ Each repository demonstrates best practices, modular design, and scalable implem
 ---
 
 ## 🛠 Contribution Guidelines
-We welcome improvements, optimizations, and suggestions.
+We welcome improvements, optimisations, and suggestions.
 
 - Open an Issue for bugs or feature requests  
 - Submit a Pull Request with clear commit messages  
@@ -31,6 +30,5 @@ Innovating user-centric digital solutions across web, mobile, and cloud.
 ---
 
 ## © License
-This project is licensed under the **MIT License** unless specified otherwise in the repository.
+This project is licensed under the **MIT License**, unless otherwise specified in the repository.
 
----
